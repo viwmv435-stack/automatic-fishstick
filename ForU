@@ -1,4 +1,4 @@
-import ForU as st
+import streamlit as st
 import time
 
 # ตั้งค่าหน้าตาแอปบนมือถือ
